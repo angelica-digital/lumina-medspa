@@ -22,12 +22,15 @@
   a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
   img { max-width: 100%; display: block; }
   button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
   h1, h2, h3, h4 {
     font-family: 'Cormorant Garamond', serif;
     font-weight: 400;
     letter-spacing: -0.02em;
     color: #FFFFFF;
   }
+
+  /* BANNER */
   .agency-banner {
     background: linear-gradient(90deg, #1a0f0a 0%, #0B0B0B 50%, #1a0f0a 100%);
     border-bottom: 1px solid rgba(212, 163, 115, 0.2);
@@ -45,6 +48,8 @@
     font-weight: 500;
   }
   .agency-banner a:hover { color: #E0BF9A; }
+
+  /* NAV */
   .navbar {
     position: sticky;
     top: 0;
@@ -71,11 +76,7 @@
     color: #FFFFFF;
   }
   .logo span { color: #D4A373; }
-  .nav-links {
-    display: flex;
-    gap: 38px;
-    list-style: none;
-  }
+  .nav-links { display: flex; gap: 38px; list-style: none; }
   .nav-links a {
     font-size: 13px;
     font-weight: 400;
@@ -97,6 +98,7 @@
   }
   .nav-links a:hover { color: #FFFFFF; }
   .nav-links a:hover::after { width: 100%; }
+
   .btn {
     display: inline-flex;
     align-items: center;
@@ -125,10 +127,8 @@
     color: #FFFFFF;
     background: transparent;
   }
-  .btn-outline:hover {
-    border-color: #D4A373;
-    color: #D4A373;
-  }
+  .btn-outline:hover { border-color: #D4A373; color: #D4A373; }
+
   .mobile-toggle {
     display: none;
     flex-direction: column;
@@ -142,6 +142,8 @@
     background-color: #FFFFFF;
     transition: all 0.3s ease;
   }
+
+  /* HERO */
   .hero {
     position: relative;
     min-height: 92vh;
@@ -198,17 +200,8 @@
     max-width: 880px;
     margin-bottom: 40px;
   }
-  .hero h1 em {
-    font-style: italic;
-    color: #D4A373;
-    font-weight: 400;
-  }
-  .hero-buttons {
-    display: flex;
-    gap: 16px;
-    flex-wrap: wrap;
-    margin-top: 16px;
-  }
+  .hero h1 em { font-style: italic; color: #D4A373; font-weight: 400; }
+  .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 16px; }
   .hero-meta {
     position: absolute;
     bottom: 40px;
@@ -220,6 +213,8 @@
     text-align: right;
   }
   .hero-meta strong { color: #D4A373; font-weight: 500; }
+
+  /* SECTIONS */
   section { padding: 120px 32px; }
   .section-container { max-width: 1320px; margin: 0 auto; }
   .section-header { text-align: center; margin-bottom: 72px; }
@@ -245,6 +240,8 @@
     margin: 20px auto 0;
     line-height: 1.7;
   }
+
+  /* SERVICES */
   .services { background-color: #0B0B0B; }
   .services-grid {
     display: grid;
@@ -287,11 +284,7 @@
     align-items: flex-end;
     gap: 24px;
   }
-  .service-info h3 {
-    font-size: 28px;
-    margin-bottom: 6px;
-    font-weight: 500;
-  }
+  .service-info h3 { font-size: 28px; margin-bottom: 6px; font-weight: 500; }
   .service-info .price {
     color: #D4A373;
     font-size: 12px;
@@ -312,11 +305,10 @@
     transition: all 0.3s ease;
     flex-shrink: 0;
   }
-  .service-card:hover .service-btn {
-    background-color: #D4A373;
-    color: #0B0B0B;
-  }
+  .service-card:hover .service-btn { background-color: #D4A373; color: #0B0B0B; }
   .service-btn svg { width: 18px; height: 18px; }
+
+  /* TESTIMONIALS */
   .testimonials {
     background-color: #121212;
     text-align: center;
@@ -367,10 +359,9 @@
     letter-spacing: 0.2em;
     text-transform: uppercase;
   }
-  .testimonial-author strong {
-    color: #D4A373;
-    font-weight: 500;
-  }
+  .testimonial-author strong { color: #D4A373; font-weight: 500; }
+
+  /* LOCATIONS */
   .locations { background-color: #0B0B0B; }
   .locations-grid {
     display: grid;
@@ -415,16 +406,150 @@
     margin-bottom: 12px;
     font-weight: 500;
   }
-  .location-content h3 {
-    font-size: 32px;
-    margin-bottom: 8px;
-    font-weight: 500;
-  }
+  .location-content h3 { font-size: 32px; margin-bottom: 8px; font-weight: 500; }
   .location-content p {
     color: #A0A0A0;
     font-size: 14px;
     line-height: 1.6;
+    margin-bottom: 18px;
   }
+  .location-route {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #D4A373;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 10px 16px;
+    border: 1px solid rgba(212, 163, 115, 0.4);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  .location-route:hover {
+    background-color: #D4A373;
+    color: #0B0B0B;
+    border-color: #D4A373;
+  }
+  .location-route svg { width: 14px; height: 14px; }
+
+  /* MAP SECTION */
+  .map-section {
+    background-color: #121212;
+    padding: 0;
+  }
+  .map-tabs {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 80px 32px 40px;
+    text-align: center;
+  }
+  .map-tabs-title {
+    font-size: clamp(32px, 4vw, 48px);
+    margin-bottom: 12px;
+    font-weight: 400;
+  }
+  .map-tabs-title em { font-style: italic; color: #D4A373; }
+  .map-tabs-subtitle {
+    color: #A0A0A0;
+    font-size: 15px;
+    max-width: 540px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+  }
+  .map-tab-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  .map-tab {
+    padding: 12px 28px;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #C8C8C8;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+  }
+  .map-tab:hover { color: #D4A373; border-color: rgba(212, 163, 115, 0.5); }
+  .map-tab.active {
+    background-color: #D4A373;
+    color: #0B0B0B;
+    border-color: #D4A373;
+  }
+  .map-wrapper {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 32px 100px;
+  }
+  .map-container {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(212, 163, 115, 0.15);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  .map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    filter: invert(0.92) hue-rotate(180deg) saturate(0.6) brightness(0.95) contrast(0.9);
+  }
+  .map-panel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .map-info-card {
+    padding: 28px;
+    background-color: #0B0B0B;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+  }
+  .map-info-card:hover {
+    border-color: rgba(212, 163, 115, 0.3);
+    transform: translateY(-4px);
+  }
+  .map-info-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    margin-bottom: 14px;
+    font-weight: 500;
+    color: #FFFFFF;
+  }
+  .map-info-card p {
+    color: #A0A0A0;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+  }
+  .map-info-card .map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #D4A373;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 12px;
+    font-weight: 500;
+  }
+  .map-info-card .map-link:hover { color: #E0BF9A; }
+  .map-info-card .map-link svg { width: 12px; height: 12px; }
+
+  /* FINAL CTA */
   .final-cta {
     background-color: #121212;
     text-align: center;
@@ -458,6 +583,8 @@
     line-height: 1.7;
   }
   .final-cta .btn { padding: 18px 40px; font-size: 13px; }
+
+  /* FOOTER */
   footer {
     background-color: #0B0B0B;
     border-top: 1px solid rgba(255, 255, 255, 0.06);
@@ -523,6 +650,8 @@
     font-style: italic;
   }
   .footer-credit strong { color: #D4A373; font-weight: 500; font-style: normal; }
+
+  /* RESPONSIVO */
   @media (max-width: 1024px) {
     .footer-container { grid-template-columns: 1fr 1fr; gap: 40px; }
     .nav-links { display: none; }
@@ -540,6 +669,8 @@
     }
     .mobile-toggle { display: flex; }
     .btn-desktop { display: none; }
+    .locations-grid { grid-template-columns: repeat(2, 1fr); }
+    .map-panel { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 768px) {
     section { padding: 80px 20px; }
@@ -552,11 +683,17 @@
     .hero-buttons { flex-direction: column; align-items: stretch; }
     .hero-buttons .btn { width: 100%; }
     .testimonials::before { font-size: 120px; top: 30px; }
+    .map-wrapper { padding: 0 20px 80px; }
+    .map-tabs { padding: 60px 20px 30px; }
+    .map-container { height: 380px; }
+    .map-panel { grid-template-columns: 1fr; gap: 16px; }
+    .map-tab { padding: 10px 20px; font-size: 11px; }
   }
 </style>
 </head>
 <body>
 
+<!-- BANNER -->
 <div class="agency-banner">
   💡 Esta é uma demonstração interativa da <strong>Angélica Digital</strong>. Quer um site exclusivo como este para sua clínica?
   <a href="https://wa.me/5511953285680?text=Olá,%20Angélica!%20Vi%20a%20demonstração%20da%20LUMINA%20MEDSPA%20e%20quero%20um%20site%20assim%20para%20minha%20clínica." target="_blank" rel="noopener">
@@ -564,6 +701,7 @@
   </a>
 </div>
 
+<!-- NAV -->
 <nav class="navbar">
   <div class="nav-container">
     <a href="#" class="logo">LUMINA<span>·</span>MEDSPA</a>
@@ -583,6 +721,7 @@
   </div>
 </nav>
 
+<!-- HERO -->
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-overlay"></div>
@@ -602,6 +741,7 @@
   </div>
 </section>
 
+<!-- SERVIÇOS -->
 <section class="services" id="servicos">
   <div class="section-container">
     <div class="section-header">
@@ -666,6 +806,7 @@
   </div>
 </section>
 
+<!-- DEPOIMENTOS -->
 <section class="testimonials" id="depoimentos">
   <div class="section-container">
     <div class="rating">
@@ -681,6 +822,7 @@
   </div>
 </section>
 
+<!-- UNIDADES -->
 <section class="locations" id="unidades">
   <div class="section-container">
     <div class="section-header">
@@ -696,6 +838,10 @@
           <span class="location-badge">São Paulo</span>
           <h3>Jardins</h3>
           <p>Rua Oscar Freire, 1230<br />Seg à Sáb · 09h — 20h</p>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Rua+Oscar+Freire+1230+Jardins+Sao+Paulo" target="_blank" rel="noopener" class="location-route">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Como Chegar
+          </a>
         </div>
       </div>
 
@@ -705,6 +851,10 @@
           <span class="location-badge">São Paulo</span>
           <h3>Moema</h3>
           <p>Av. Ibirapuera, 2200<br />Seg à Sáb · 09h — 20h</p>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Ibirapuera+2200+Moema+Sao+Paulo" target="_blank" rel="noopener" class="location-route">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Como Chegar
+          </a>
         </div>
       </div>
 
@@ -714,12 +864,71 @@
           <span class="location-badge">Barueri</span>
           <h3>Alphaville</h3>
           <p>Al. Rio Negro, 500<br />Seg à Sex · 10h — 21h</p>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Al.+Rio+Negro+500+Alphaville+Barueri" target="_blank" rel="noopener" class="location-route">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Como Chegar
+          </a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- NOVA SEÇÃO: MAPA DARK MODE COM ABAS -->
+<section class="map-section">
+  <div class="map-tabs">
+    <h2 class="map-tabs-title">Estamos <em>perto de você</em></h2>
+    <p class="map-tabs-subtitle">Selecione a unidade e veja a rota diretamente no mapa.</p>
+    <div class="map-tab-buttons">
+      <button class="map-tab active" data-map="jardins">Jardins</button>
+      <button class="map-tab" data-map="moema">Moema</button>
+      <button class="map-tab" data-map="alphaville">Alphaville</button>
+    </div>
+  </div>
+
+  <div class="map-wrapper">
+    <div class="map-container">
+      <iframe id="mapFrame" src="https://www.google.com/maps?q=Rua+Oscar+Freire+1230+Jardins+Sao+Paulo&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="map-panel">
+      <div class="map-info-card">
+        <h4>Jardins</h4>
+        <p>Rua Oscar Freire, 1230<br />Jardins — São Paulo, SP</p>
+        <p>Seg à Sáb · 09h — 20h</p>
+        <p>(11) 95328-5680</p>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Rua+Oscar+Freire+1230+Jardins+Sao+Paulo" target="_blank" rel="noopener" class="map-link">
+          Abrir no Google Maps
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+
+      <div class="map-info-card">
+        <h4>Moema</h4>
+        <p>Av. Ibirapuera, 2200<br />Moema — São Paulo, SP</p>
+        <p>Seg à Sáb · 09h — 20h</p>
+        <p>(11) 95328-5680</p>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Ibirapuera+2200+Moema+Sao+Paulo" target="_blank" rel="noopener" class="map-link">
+          Abrir no Google Maps
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+
+      <div class="map-info-card">
+        <h4>Alphaville</h4>
+        <p>Al. Rio Negro, 500<br />Alphaville — Barueri, SP</p>
+        <p>Seg à Sex · 10h — 21h</p>
+        <p>(11) 95328-5680</p>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Al.+Rio+Negro+500+Alphaville+Barueri" target="_blank" rel="noopener" class="map-link">
+          Abrir no Google Maps
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
 <section class="final-cta">
   <div class="section-container">
     <h2>Pronta para destacar sua <em>melhor versão?</em></h2>
@@ -730,6 +939,7 @@
   </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
   <div class="footer-container">
     <div class="footer-brand">
@@ -773,13 +983,28 @@
 </footer>
 
 <script>
+  // MENU MOBILE
   const toggle = document.getElementById('mobileToggle');
   const navLinks = document.getElementById('navLinks');
-  toggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
-  });
+  toggle.addEventListener('click', () => navLinks.classList.toggle('active'));
   document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => navLinks.classList.remove('active'));
+  });
+
+  // ABAS DO MAPA
+  const mapTabs = document.querySelectorAll('.map-tab');
+  const mapFrame = document.getElementById('mapFrame');
+  const mapData = {
+    jardins: 'https://www.google.com/maps?q=Rua+Oscar+Freire+1230+Jardins+Sao+Paulo&output=embed',
+    moema: 'https://www.google.com/maps?q=Av.+Ibirapuera+2200+Moema+Sao+Paulo&output=embed',
+    alphaville: 'https://www.google.com/maps?q=Al.+Rio+Negro+500+Alphaville+Barueri&output=embed'
+  };
+  mapTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      mapTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      mapFrame.src = mapData[tab.dataset.map];
+    });
   });
 </script>
 
